@@ -15,7 +15,7 @@ h1{font-size:1.7rem}h2{font-size:1.2rem;margin-top:2rem}a{color:#0f766e}
 <body>
 <p class="lang"><a href="index.html">English</a></p>
 <h1>ScreenTranslate – Zásady ochrany osobných údajov</h1>
-<p>Naposledy aktualizované: 27. novembra 2026</p>
+<p>Naposledy aktualizované: 9. decembra 2026</p>
 
 <p class="note"><strong>Stručne:</strong> ScreenTranslate prekladá text, ktorý je na obrazovke vášho telefónu, a preklad prebieha celý vo vašom zariadení. Nemáme žiadne servery, používateľské účty, reklamy ani vlastnú analytiku a text ani snímky vašej obrazovky nikdy nedostávame. Internet aplikácia používa len na stiahnutie jazykových balíkov od Googlu a na kontrolu voliteľného predplatného v Google Play.</p>
 
@@ -29,9 +29,10 @@ h1{font-size:1.7rem}h2{font-size:1.2rem;margin-top:2rem}a{color:#0f766e}
 
 <h2>3. Preklad a jazykové balíky</h2>
 <p>Rozpoznávanie textu, určovanie jazyka a preklad zabezpečujú modely Google ML Kit, ktoré bežia vo vašom telefóne. Jazykové balíky sa raz stiahnu zo serverov Googlu, keď sa na to rozhodnete (alebo potvrdíte ponuku na stiahnutie v aplikácii); okrem kontroly voliteľného predplatného v Google Play (časť 5) je to jediný dôvod, prečo aplikácia používa internet. Text, ktorý prekladáte, sa na preklad nikdy neposiela na žiadny server.</p>
+<p><strong>Voliteľný preklad pomocou AI (Gemini Nano).</strong> Na telefónoch, ktoré to podporujú, môžete zapnúť preklad cez Gemini Nano, model AI zabudovaný vo vašom telefóne. Predvolene je vypnutý. Keď je zapnutý, text sa prekladá vo vašom zariadení systémovou službou Google AICore; neposiela sa nám ani na žiadny server na preklad. Po zapnutí systémová služba raz stiahne model AI, čo zabezpečuje Google. Ak model nie je dostupný alebo zlyhá, aplikácia použije štandardný prekladač opísaný vyššie. Google môže zbierať technické diagnostiky zo svojich komponentov GenAI, ako opisuje <a href="https://developers.google.com/ml-kit/android-data-disclosure">dokumentácia Googlu o údajoch ML Kit</a>.</p>
 
 <h2>4. Údaje uložené vo vašom zariadení</h2>
-<p>Aplikácia v súkromnom úložisku ukladá len svoje nastavenia: zvolený jazyk prekladu a jazyk ponuky, voľbu témy a otáčania obrazovky, voľby oznámení, zoznam aplikácií, ktoré ste zapli na automatický preklad, texty ponuky preložené do vášho jazyka a dátum a čas prvého spustenia aplikácie (slúži na výpočet skúšobnej doby, časť 5). My nič z toho nedostávame, nekopírujeme ani k tomu nemáme prístup. Môžete to odstrániť vymazaním údajov aplikácie alebo jej odinštalovaním. Preklady sa pre rýchlosť držia len v pamäti a po zastavení aplikácie sa vymažú.</p>
+<p>Aplikácia v súkromnom úložisku ukladá len svoje nastavenia: zvolený jazyk prekladu a jazyk ponuky, voľbu témy a otáčania obrazovky, voľby oznámení, zoznam aplikácií, ktoré ste zapli na automatický preklad, vaše voľby pre malé tlačidlo zapnúť/vypnúť zobrazené nad týmito aplikáciami (vrátane aplikácií, ktoré ste pozastavili, a miesta, kam ste ho posunuli), texty ponuky preložené do vášho jazyka a dátum a čas prvého spustenia aplikácie (slúži na výpočet skúšobnej doby, časť 5). My nič z toho nedostávame, nekopírujeme ani k tomu nemáme prístup. Môžete to odstrániť vymazaním údajov aplikácie alebo jej odinštalovaním. Preklady sa pre rýchlosť držia len v pamäti a po zastavení aplikácie sa vymažú.</p>
 <p>Zabudované zálohovanie Androidu (napríklad „Zálohovanie Google One“) môže tieto nastavenia a dátum prvého spustenia zahrnúť do zálohy vášho účtu Google, aby sa po preinštalovaní aplikácie skúšobná doba nezačala odznova. Robí to Android/Google podľa nastavení zálohovania vo vašom telefóne, nie my, a môžete ho vypnúť v nastaveniach telefónu.</p>
 
 <h2>5. Bezplatná verzia, skúšobná doba a predplatné</h2>
